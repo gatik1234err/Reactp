@@ -1,0 +1,55 @@
+{
+  "exportedAt": "2026-06-18T16:30:05.390Z",
+  "nodeId": "0061f5be",
+  "isLeader": true,
+  "leaderId": "0061f5be",
+  "windowCount": 5,
+  "globalBounds": {
+    "minX": 0,
+    "minY": 33,
+    "maxX": 1470,
+    "maxY": 956
+  },
+  "nodes": {
+    "9f19cc9c": {
+      "isLeader": true,
+      "isSelf": true,
+      "screenX": 0,
+      "screenY": 33,
+      "outerWidth": 1470,
+      "outerHeight": 923,
+      "lastSeen": 1781800108351
+    },
+    "0061f5be": {
+      "isLeader": true,
+      "isSelf": true,
+      "screenX": 0,
+      "screenY": 33,
+      "outerWidth": 1470,
+      "outerHeight": 923,
+      "lastSeen": 1781800108351
+    },
+    "073d8000": {
+      "screenX": 200,
+      "screenY": 200,
+      "outerWidth": 800,
+      "outerHeight": 664,
+      "lastSeen": 1781800111294,
+      "id": "073d8000"
+    },
+    "1e4e6331": {
+      "screenX": 200,
+      "screenY": 200,
+      "outerWidth": 800,
+      "outerHeight": 664,
+      "lastSeen": 1781800185439,
+      "id": "1e4e6331"
+    }
+  },
+  "localWindow": {
+    "screenX": 0,
+    "screenY": 33,
+    "outerWidth": 1470,
+    "outerHeight": 923
+  }
+}
